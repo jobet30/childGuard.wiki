@@ -12,7 +12,7 @@ Welcome to the ChildGuard360 project documentation! This project aims to revolut
 * Foster Community Engagement: Build stronger connections with community members to gather feedback and enhance service delivery.
 
 # **Table of Contents**
-* [Project Goals](https://github.com/jobet30/childGuard.wiki.git)
+* [Project Goals](https://github.com/jobet30/wiki/Home/ProjectGoals.md)
 * [Team Roles](https://github.com/jobet30/childGuard/wiki/Home/Roles.md)
 * [User Stories](https://github.com/jobet30/childGuard/wiki/Home/UserStories.md)
 * [Development Iterations](https://github.com/jobet30/childGuard/wiki/Home/Iterations.md)
